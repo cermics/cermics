@@ -34,6 +34,7 @@ navbar-links:
     - Teaching: "teaching"
     - Activity reports: "activity-reports"
     - Evaluation reports: "evaluation-reports"
+    - Sustainability: "https://cermics.github.io/dd"
 #  Cauchy Fellowship: "cauchy-fellowship"
   Seminars:
     - Colloquium: "https://cermics.github.io/colloquium"
